@@ -1,3 +1,5 @@
+> Imported copy of [agent0ai/agent-zero](https://github.com/agent0ai/agent-zero) by agent0ai, kept for reference.
+
 <div align="center">
 
 <img src="docs/res/a0-vector-graphics/horizontal_banner.svg" alt="Agent Zero Banner" width="100%"/>
